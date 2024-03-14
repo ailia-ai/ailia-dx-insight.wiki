@@ -4,6 +4,7 @@ ailia DX Insight release note
 
 ```
 2023/03/15
+
 ```
 
 # 0.9.3
