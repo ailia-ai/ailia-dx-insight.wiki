@@ -1,13 +1,5 @@
 ailia DX Insight release note
 
-# 1.1.2.1
-
-```
-2024/09/25
-・macOS 15で起動できない問題を修正
-（Windows版は更新なし）
-```
-
 # 1.1.0
 
 ```
