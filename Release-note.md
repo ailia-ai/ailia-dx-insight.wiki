@@ -1,5 +1,7 @@
 ailia DX Insight release note
 
+# 1.1.0
+
 ```
 2024/08/07
 
